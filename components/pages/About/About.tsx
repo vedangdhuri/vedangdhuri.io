@@ -23,7 +23,7 @@ import {
   FileText,
   Download,
 } from "lucide-react";
-import main_image from "@/public/img/main_image.png";
+import main_image from "@/public/img/main_image.jpg";
 
 gsap.registerPlugin(ScrollTrigger);
 
